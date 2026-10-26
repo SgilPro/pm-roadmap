@@ -11,10 +11,10 @@
 // A blocked request (403 etc.) is NOT evidence a job is closed — see the script.
 // closedAt on a job is the removal timer: it is retired on the next run 7+ days later.
 const JOBS_META = {
-  checkedAt: "2026-10-19",
+  checkedAt: "2026-10-26",
   checkMethod: "HEAD 每個職缺頁，依 HTTP 狀態碼判定",
   trackingSince: "2026-06-30",  // 統計窗口起點：職缺清單建立日
-  retiredTotal: 15                // 累計因下架而從清單移除的筆數
+  retiredTotal: 16                // 累計因下架而從清單移除的筆數
 };
 
 const JOBS_DATA = [
@@ -82,19 +82,7 @@ const JOBS_DATA = [
     url: "https://www.cake.me/companies/hour-loop/jobs/amazon-amazon-project-manager"
   },
   {
-    rank: 6, tier: "later", health: "closed", closedAt: "2026-10-19",
-    title: "Project Manager（政府標案）",
-    company: "SYSTEX 精誠資訊",
-    type: "PJM",
-    salary: "面議",
-    exp: "面議",
-    match: 50,
-    tags: ["政府標案", "大型企業", "傳統IT"],
-    why: "政府標案 PM 流程很不一樣，學到的 skill 轉移性低。暫緩，除非你明確想走政府專案路線。",
-    url: "https://www.cake.me/companies/systex/jobs/pjm-project-manager-government-projects-v30h"
-  },
-  {
-    rank: 7, tier: "later", health: "open",
+    rank: 6, tier: "later", health: "open",
     title: "Business Analyst",
     company: "雲策數據",
     type: "BA",
@@ -106,7 +94,7 @@ const JOBS_DATA = [
     url: "https://www.cake.me/companies/104-company-1a2x6blq4a/jobs/business-analyst1"
   },
   {
-    rank: 8, tier: "later", health: "unknown",
+    rank: 7, tier: "later", health: "unknown",
     title: "PM（台中）",
     company: "庠菻",
     type: "PJM",
