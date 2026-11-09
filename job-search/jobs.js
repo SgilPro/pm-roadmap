@@ -11,10 +11,10 @@
 // A blocked request (403 etc.) is NOT evidence a job is closed — see the script.
 // closedAt on a job is the removal timer: it is retired on the next run 7+ days later.
 const JOBS_META = {
-  checkedAt: "2026-11-02",
+  checkedAt: "2026-11-09",
   checkMethod: "HEAD 每個職缺頁，依 HTTP 狀態碼判定",
   trackingSince: "2026-06-30",  // 統計窗口起點：職缺清單建立日
-  retiredTotal: 16                // 累計因下架而從清單移除的筆數
+  retiredTotal: 18                // 累計因下架而從清單移除的筆數
 };
 
 const JOBS_DATA = [
@@ -58,19 +58,7 @@ const JOBS_DATA = [
     url: "https://www.cake.me/companies/GoFreight/jobs/associate-product-manager-ccf"
   },
   {
-    rank: 4, tier: "track", health: "closed", closedAt: "2026-11-02",
-    title: "Product Manager（電商 SaaS）",
-    company: "Shopline",
-    type: "PDM",
-    salary: "面議",
-    exp: "3 年以上",
-    match: 70,
-    tags: ["電商SaaS", "英文JD", "3yr要求", "知名度高"],
-    why: "台灣知名電商 SaaS，產品 scope 大。3yr 要求稍高，但若 portfolio 強可以試。英文工作環境。",
-    url: "https://www.cake.me/companies/shopline/jobs/tpd0303product-manager"
-  },
-  {
-    rank: 5, tier: "track", health: "open",
+    rank: 4, tier: "track", health: "open",
     title: "Amazon Project Manager（電商代操）",
     company: "HourLoop",
     type: "PJM",
@@ -82,19 +70,7 @@ const JOBS_DATA = [
     url: "https://www.cake.me/companies/hour-loop/jobs/amazon-amazon-project-manager"
   },
   {
-    rank: 6, tier: "later", health: "closed", closedAt: "2026-11-02",
-    title: "Business Analyst",
-    company: "雲策數據",
-    type: "BA",
-    salary: "面議",
-    exp: "面議",
-    match: 60,
-    tags: ["BA不是PM", "數據分析", "可作橋接"],
-    why: "BA 和 PM 職責不同，但若 GA4/SQL 先補好，BA 可作為過渡橋接再往 PM 跳。",
-    url: "https://www.cake.me/companies/104-company-1a2x6blq4a/jobs/business-analyst1"
-  },
-  {
-    rank: 7, tier: "later", health: "unknown",
+    rank: 5, tier: "later", health: "unknown",
     title: "PM（台中）",
     company: "庠菻",
     type: "PJM",
