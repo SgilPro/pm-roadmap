@@ -11,7 +11,7 @@
 // A blocked request (403 etc.) is NOT evidence a job is closed — see the script.
 // closedAt on a job is the removal timer: it is retired on the next run 7+ days later.
 const JOBS_META = {
-  checkedAt: "2026-11-16",
+  checkedAt: "2026-11-23",
   checkMethod: "HEAD 每個職缺頁，依 HTTP 狀態碼判定",
   trackingSince: "2026-06-30",  // 統計窗口起點：職缺清單建立日
   retiredTotal: 18                // 累計因下架而從清單移除的筆數
@@ -33,7 +33,7 @@ const JOBS_DATA = [
     url: "https://www.cake.me/companies/akohub/jobs/project-manager-shopify-store-system-integration"
   },
   {
-    rank: 2, tier: "top", health: "open",
+    rank: 2, tier: "top", health: "closed", closedAt: "2026-11-23",
     title: "產品經理 PM（Tasker 外包網）",
     company: "addcn",
     pdmExposure: "high",
@@ -46,7 +46,7 @@ const JOBS_DATA = [
     url: "https://www.cake.me/companies/addcn/jobs/tasker-outsourcing-network-product-manager-pm"
   },
   {
-    rank: 3, tier: "track", health: "open",
+    rank: 3, tier: "track", health: "closed", closedAt: "2026-11-23",
     title: "Associate Product Manager",
     company: "GoFreight",
     type: "APM",
