@@ -11,10 +11,10 @@
 // A blocked request (403 etc.) is NOT evidence a job is closed — see the script.
 // closedAt on a job is the removal timer: it is retired on the next run 7+ days later.
 const JOBS_META = {
-  checkedAt: "2026-11-23",
+  checkedAt: "2026-11-30",
   checkMethod: "HEAD 每個職缺頁，依 HTTP 狀態碼判定",
   trackingSince: "2026-06-30",  // 統計窗口起點：職缺清單建立日
-  retiredTotal: 18                // 累計因下架而從清單移除的筆數
+  retiredTotal: 20                // 累計因下架而從清單移除的筆數
 };
 
 const JOBS_DATA = [
@@ -33,32 +33,7 @@ const JOBS_DATA = [
     url: "https://www.cake.me/companies/akohub/jobs/project-manager-shopify-store-system-integration"
   },
   {
-    rank: 2, tier: "top", health: "closed", closedAt: "2026-11-23",
-    title: "產品經理 PM（Tasker 外包網）",
-    company: "addcn",
-    pdmExposure: "high",
-    type: "PDM",
-    salary: "60–85 萬/年",
-    exp: "2 年以上",
-    match: 72,
-    tags: ["PDM", "網站UX", "數據分析", "物流加分"],
-    why: "需網站開發流程 + UI/UX 背景（你有），補好 GA4 後即可投。PDM 列表裡門檻最符合你的。",
-    url: "https://www.cake.me/companies/addcn/jobs/tasker-outsourcing-network-product-manager-pm"
-  },
-  {
-    rank: 3, tier: "track", health: "closed", closedAt: "2026-11-23",
-    title: "Associate Product Manager",
-    company: "GoFreight",
-    type: "APM",
-    salary: "面議",
-    exp: "2 年以上",
-    match: 73,
-    tags: ["APM 入門", "物流SaaS", "英文環境", "垂直SaaS"],
-    why: "APM 職級是很好的轉職跳板。物流 SaaS 技術背景吃重，你的工程底子是加分。英文環境需準備。",
-    url: "https://www.cake.me/companies/GoFreight/jobs/associate-product-manager-ccf"
-  },
-  {
-    rank: 4, tier: "track", health: "open",
+    rank: 2, tier: "track", health: "open",
     title: "Amazon Project Manager（電商代操）",
     company: "HourLoop",
     type: "PJM",
@@ -70,7 +45,7 @@ const JOBS_DATA = [
     url: "https://www.cake.me/companies/hour-loop/jobs/amazon-amazon-project-manager"
   },
   {
-    rank: 5, tier: "later", health: "unknown",
+    rank: 3, tier: "later", health: "unknown",
     title: "PM（台中）",
     company: "庠菻",
     type: "PJM",
